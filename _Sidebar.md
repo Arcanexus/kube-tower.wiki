@@ -24,6 +24,7 @@
 - [Overview page](Overview-page)
 - [Images page](Images-page)
 - [Helm charts page](Helm-charts-page)
+- [Security page](Security-page)
 - [Administration page](Administration-page)
 - [Statuses and versions](Statuses-and-versions)
 

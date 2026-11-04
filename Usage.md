@@ -5,7 +5,7 @@ How to find your way in kube-tower: what every page has in common. Each page has
 | **Overview** | What to act on first, figures of the whole inventory | [Overview page](Overview-page) |
 | **Images** | Every image, its versions and its vulnerabilities | [Images page](Images-page) |
 | **Helm charts** | Every chart of the ArgoCD Applications and its subcharts | [Helm charts page](Helm-charts-page) |
-| **Security** | The reports of Trivy Operator | [Security](Security) |
+| **Security** | The reports of Trivy Operator | [Security page](Security-page) |
 | **Administration** | Scans, Trivy, clusters, pods, credentials, settings, API, logs | [Administration page](Administration-page) |
 | **About** | Version, latest release, what this instance runs | [below](#about) |
 
