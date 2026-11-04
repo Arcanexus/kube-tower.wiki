@@ -3,6 +3,7 @@
 **Getting started**
 
 - [Quick start](Quick-start)
+- [Prerequisites](Prerequisites)
 - [Installation](Installation)
 - [Upgrading](Upgrading)
 - [Comparison](Comparison)
@@ -20,6 +21,10 @@
 **Use the UI**
 
 - [Usage](Usage)
+- [Overview page](Overview-page)
+- [Images page](Images-page)
+- [Helm charts page](Helm-charts-page)
+- [Administration page](Administration-page)
 - [Statuses and versions](Statuses-and-versions)
 
 **Reference**

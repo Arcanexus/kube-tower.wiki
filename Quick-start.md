@@ -1,4 +1,5 @@
-From nothing to the first dashboard in a few minutes, on any Kubernetes 1.25+ cluster. kube-tower
+From nothing to the first dashboard in a few minutes, on any Kubernetes 1.25+ cluster with about
+0.5 CPU core and 2 GiB of memory free (see [prerequisites](Prerequisites)). kube-tower
 only reads: it never changes anything in the cluster.
 
 ## 1. Install
@@ -39,7 +40,7 @@ unreachable clusters, critical vulnerabilities with a fix, major updates.
 - **Security**: the reports of Trivy Operator, when it is installed.
 - **Administration**: scans, clusters, credentials, logs.
 
-The [usage](Usage) page tours every page, [statuses and versions](Statuses-and-versions) explains what
+The [usage](Usage) page tours the UI and links to one page per screen, [statuses and versions](Statuses-and-versions) explains what
 `outdated`, `unknown` and the update types mean.
 
 ## 4. Next steps

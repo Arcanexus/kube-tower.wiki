@@ -10,9 +10,10 @@ dashboard: which ones have a newer version, what is urgent, where each one runs.
 | --- | --- |
 | Try it in a few minutes | [Quick start](Quick-start) |
 | Know how it differs from Renovate, watchtower, version-checker... | [Comparison](Comparison) |
+| Size the cluster, check what is needed | [Prerequisites](Prerequisites) |
 | Install it for real (ingress, ArgoCD) | [Installation](Installation) |
 | Scan other clusters, private registries, add single sign-on | [Configure](#configure) |
-| Understand a page or a status | [Usage](Usage), [Statuses and versions](Statuses-and-versions) |
+| Understand a page or a status | [Usage](Usage) and one page per screen, [Statuses and versions](Statuses-and-versions) |
 | Look up a setting, a chart value, an endpoint, a metric | [Reference](#reference) |
 | Fix an error | [Troubleshooting](Troubleshooting) |
 
@@ -21,7 +22,8 @@ dashboard: which ones have a newer version, what is urgent, where each one runs.
 | Page | Content |
 | --- | --- |
 | [Quick start](Quick-start) | install, first login, first scan, next steps |
-| [Installation](Installation) | requirements, Helm, ArgoCD (complete example, distributed mode), uninstalling |
+| [Prerequisites](Prerequisites) | Kubernetes, tools, optional components, network, hardware guidelines by size of inventory |
+| [Installation](Installation) | Helm, ArgoCD (complete example, distributed mode), uninstalling |
 | [Upgrading](Upgrading) | upgrade commands and what changes between versions |
 | [Comparison](Comparison) | kube-tower next to watchtower, Renovate, version-checker, Nova, Argo CD Image Updater, Trivy Operator |
 
@@ -41,7 +43,11 @@ dashboard: which ones have a newer version, what is urgent, where each one runs.
 
 | Page | Content |
 | --- | --- |
-| [Usage](Usage) | every page: Overview, Images, Helm charts, Security, Administration, About |
+| [Usage](Usage) | what all pages share: sidebar, top bar, lists, detail panels, About |
+| [Overview page](Overview-page) | tiles, the to do list, charts |
+| [Images page](Images-page) | versions and vulnerabilities of every image, detail panel |
+| [Helm charts page](Helm-charts-page) | charts and subcharts, detail panel |
+| [Administration page](Administration-page) | scans, clusters, pods, settings, API, logs |
 | [Statuses and versions](Statuses-and-versions) | statuses, how tags are compared, versioning schemes, floating tags, charts |
 
 ## Reference

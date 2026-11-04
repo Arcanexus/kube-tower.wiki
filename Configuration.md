@@ -117,14 +117,14 @@ Environment overrides: `KUBE_TOWER_LOG_LEVEL`, `KUBE_TOWER_REFRESH_INTERVAL`, `K
 | Section | Guide |
 | --- | --- |
 | `clusters` | [clusters](Clusters) |
-| `images`, `helm` | [statuses and versions](Statuses-and-versions), [usage](Usage) |
+| `images`, `helm` | [statuses and versions](Statuses-and-versions), [Images page](Images-page), [Helm charts page](Helm-charts-page) |
 | `registries` | [registries](Registries) |
-| `git` | [Helm charts read from git](Usage#helm-charts), [troubleshooting](Troubleshooting#helm-charts) |
+| `git` | [Helm charts read from git](Helm-charts-page), [troubleshooting](Troubleshooting#helm-charts) |
 | `vulnerabilities` | [vulnerabilities](Vulnerabilities), and the table below |
 | `security` | [security](Security) |
 | `auth` | [authentication](Authentication) |
 | `roles`, `internal`, `redis` | [scaling](Scaling) |
-| `logs` | [Logs tab](Usage#logs) |
+| `logs` | [Logs tab](Administration-page#logs) |
 
 ## Vulnerabilities (Trivy)
 
