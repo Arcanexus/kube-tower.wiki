@@ -1,41 +1,66 @@
 kube-tower connects to all your Kubernetes clusters, inventories every container image and every Helm
-chart (with its subcharts), and tells you which ones have a newer version available, as a read-only
-dashboard: it never updates anything.
+chart (with its subcharts), and shows their versions, their lifecycle and their vulnerabilities in one
+dashboard: which ones have a newer version, what is urgent, where each one runs.
 
 ![Overview](images/overview.png)
 
-New here? Install it with the [quick start](https://github.com/Arcanexus/kube-tower/blob/main/README.md#quick-start), then follow the guides below.
+## Where to start
+
+| I want to | Read |
+| --- | --- |
+| Try it in a few minutes | [Quick start](Quick-start) |
+| Know how it differs from Renovate, watchtower, version-checker... | [Comparison](Comparison) |
+| Install it for real (ingress, ArgoCD) | [Installation](Installation) |
+| Scan other clusters, private registries, add single sign-on | [Configure](#configure) |
+| Understand a page or a status | [Usage](Usage), [Statuses and versions](Statuses-and-versions) |
+| Look up a setting, a chart value, an endpoint, a metric | [Reference](#reference) |
+| Fix an error | [Troubleshooting](Troubleshooting) |
 
 ## Getting started
 
-| Guide | Content |
+| Page | Content |
 | --- | --- |
-| [Installation](Installation) | Helm, ArgoCD, ingress, upgrades, requirements |
-| [Configuration](Configuration) | every setting, registry authentication, secrets |
-| [Authentication](Authentication) | login, admin password, local accounts, SSO with OIDC (Authentik, Dex, Keycloak), readonly and admin roles, API with Basic auth |
-| [Clusters](Clusters) | registering remote clusters, reusing ArgoCD clusters |
-| [Registries](Registries) | Docker Hub, ECR, Artifact Registry, ACR, Harbor, Artifactory...: authentication, private CAs |
+| [Quick start](Quick-start) | install, first login, first scan, next steps |
+| [Installation](Installation) | requirements, Helm, ArgoCD (complete example, distributed mode), uninstalling |
+| [Upgrading](Upgrading) | upgrade commands and what changes between versions |
+| [Comparison](Comparison) | kube-tower next to watchtower, Renovate, version-checker, Nova, Argo CD Image Updater, Trivy Operator |
 
-## Using kube-tower
+## Configure
 
-| Guide | Content |
+| Page | Content |
 | --- | --- |
-| [Usage](Usage) | the pages, filters and sorting, rescans, administration, statuses, JSON API |
-| [Vulnerabilities](Vulnerabilities) | CVE detection with Trivy Operator reports or Trivy |
+| [Clusters](Clusters) | registering remote clusters, reusing ArgoCD clusters, EKS, GKE and AKS |
+| [Registries](Registries) | Docker Hub, ECR, Artifact Registry, ACR, Harbor, Artifactory...: credentials, cloud identities, private CAs |
+| [Authentication](Authentication) | admin account, local accounts, single sign-on with OIDC (Authentik, Dex, Keycloak), roles |
+| [Vulnerabilities](Vulnerabilities) | CVEs from Trivy Operator reports or Trivy, the Trivy setups |
 | [Security](Security) | Trivy Operator config audit, exposed secrets, RBAC, infrastructure and compliance reports |
-| [Metrics and Grafana](Metrics-and-Grafana) | Prometheus exporter, PromQL examples, alerts, Grafana dashboard |
-| [Troubleshooting](Troubleshooting) | common errors and how to fix them |
+| [Scaling](Scaling) | distributed mode: UI, controller, worker and Trivy pods, Valkey, sizing |
+| [Metrics and Grafana](Metrics-and-Grafana) | Prometheus metrics, PromQL examples, alerts, Grafana dashboard |
 
-## Inside kube-tower
+## Use the UI
 
-| Guide | Content |
+| Page | Content |
 | --- | --- |
-| [Architecture](Architecture) | diagrams of the roles, the single and distributed modes, a scan step by step |
-| [Scaling](Scaling) | distributed mode: UI, controller, worker and Trivy pods, standby controller, Redis / Valkey |
-| [Development](Development) | run locally, tests and coverage, project layout, releases |
-| [ADR 0001](ADR-0001-kube-tower-architecture) | architecture decisions |
-| [ADR 0002](ADR-0002-horizontal-scaling-with-roles) | horizontal scaling with roles |
-| [ADR 0003](ADR-0003-the-processes-talk-through-Valkey) | the processes talk through Valkey |
+| [Usage](Usage) | every page: Overview, Images, Helm charts, Security, Administration, About |
+| [Statuses and versions](Statuses-and-versions) | statuses, how tags are compared, versioning schemes, floating tags, charts |
+
+## Reference
+
+| Page | Content |
+| --- | --- |
+| [Configuration](Configuration) | every setting of `config.yaml` |
+| [Chart values](Chart-values) | every value of the Helm chart |
+| [API](API) | JSON endpoints, authentication, examples |
+| [Permissions](Permissions) | every Kubernetes permission, and the options that widen them |
+| [Network and ports](Network-and-ports) | ports, endpoints, outbound connections, network policies |
+
+## Help and internals
+
+| Page | Content |
+| --- | --- |
+| [Troubleshooting](Troubleshooting) | common errors and how to fix them, by topic |
+| [Architecture](Architecture) | the roles, single and distributed modes, a scan step by step, design choices |
+| [Development](Development) | run locally, tests, project layout, documentation, releases |
 
 The [changelog](https://github.com/Arcanexus/kube-tower/blob/main/CHANGELOG.md) lists what changed in each version.
 

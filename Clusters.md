@@ -252,6 +252,18 @@ clusters:
       current-context: aks-prod
 ```
 
+## Checking the clusters
+
+The **Clusters** tab of the [Administration](Usage#clusters) page lists every cluster kube-tower
+knows, where it comes from (`in-cluster`, `secret`, `argocd-secret`), its Kubernetes version and whether
+it answered, with its images and charts. An unreachable cluster shows the connection error. **Test the
+connectivity**, in the Scans and Trivy tab, reads the cluster Secrets again and calls the API server of
+every cluster.
+
+![Clusters](images/clusters.png)
+
+The permissions needed on each cluster are listed in [permissions](Permissions).
+
 ## Supported authentication methods
 
 | Method | Supported | Notes |

@@ -2,25 +2,39 @@
 
 **Getting started**
 
+- [Quick start](Quick-start)
 - [Installation](Installation)
-- [Configuration](Configuration)
-- [Authentication](Authentication)
+- [Upgrading](Upgrading)
+- [Comparison](Comparison)
+
+**Configure**
+
 - [Clusters](Clusters)
 - [Registries](Registries)
-
-**Using kube-tower**
-
-- [Usage](Usage)
+- [Authentication](Authentication)
 - [Vulnerabilities](Vulnerabilities)
 - [Security](Security)
+- [Scaling](Scaling)
 - [Metrics and Grafana](Metrics-and-Grafana)
+
+**Use the UI**
+
+- [Usage](Usage)
+- [Statuses and versions](Statuses-and-versions)
+
+**Reference**
+
+- [Configuration](Configuration)
+- [Chart values](Chart-values)
+- [API](API)
+- [Permissions](Permissions)
+- [Network and ports](Network-and-ports)
+
+**Help**
+
 - [Troubleshooting](Troubleshooting)
 
 **Inside kube-tower**
 
 - [Architecture](Architecture)
-- [Scaling](Scaling)
 - [Development](Development)
-- [ADR 0001: kube-tower architecture](ADR-0001-kube-tower-architecture)
-- [ADR 0002: horizontal scaling with roles](ADR-0002-horizontal-scaling-with-roles)
-- [ADR 0003: the processes talk through Valkey](ADR-0003-the-processes-talk-through-Valkey)
