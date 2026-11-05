@@ -26,6 +26,7 @@
 - [Images page](Images-page)
 - [Helm charts page](Helm-charts-page)
 - [Security page](Security-page)
+- [Clusters page](Clusters-page)
 - [Administration page](Administration-page)
 - [Statuses and versions](Statuses-and-versions)
 

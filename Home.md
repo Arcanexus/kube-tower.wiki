@@ -49,6 +49,7 @@ dashboard: which ones have a newer version, what is urgent, where each one runs.
 | [Images page](Images-page) | versions and vulnerabilities of every image, detail panel |
 | [Helm charts page](Helm-charts-page) | charts and subcharts, detail panel |
 | [Security page](Security-page) | Trivy Operator reports: tiles, list, failed checks |
+| [Clusters page](Clusters-page) | nodes by role and node group, their versions, what differs |
 | [Administration page](Administration-page) | scans, clusters, pods, settings, API, logs |
 | [Statuses and versions](Statuses-and-versions) | statuses, how tags are compared, versioning schemes, floating tags, charts |
 
