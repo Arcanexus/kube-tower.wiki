@@ -33,7 +33,8 @@ dashboard: which ones have a newer version, what is urgent, where each one runs.
 | --- | --- |
 | [Clusters](Clusters) | registering remote clusters, reusing ArgoCD clusters, EKS, GKE and AKS |
 | [Registries](Registries) | Docker Hub, ECR, Artifact Registry, ACR, Harbor, Artifactory...: credentials, cloud identities, private CAs |
-| [Authentication](Authentication) | admin account, local accounts, single sign-on with OIDC (Authentik, Dex, Keycloak), roles |
+| [Authentication](Authentication) | admin account, local accounts, single sign-on with OIDC (Authentik, Dex, Keycloak) |
+| [RBAC](RBAC) | roles, permissions per action, clusters each role sees, roles from OIDC groups |
 | [Vulnerabilities](Vulnerabilities) | CVEs from Trivy Operator reports or Trivy, the Trivy setups |
 | [Security](Security) | Trivy Operator config audit, exposed secrets, RBAC, infrastructure and compliance reports |
 | [Scaling](Scaling) | distributed mode: UI, controller, worker and Trivy pods, Valkey, sizing |

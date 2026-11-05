@@ -13,6 +13,7 @@
 - [Clusters](Clusters)
 - [Registries](Registries)
 - [Authentication](Authentication)
+- [RBAC](RBAC)
 - [Vulnerabilities](Vulnerabilities)
 - [Security](Security)
 - [Scaling](Scaling)

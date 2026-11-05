@@ -1,6 +1,6 @@
 Six tabs to run and check kube-tower; Logs is the last one. Each action needs a permission of
 the user's role: without it, its button is greyed out. The Logs and Settings tabs are hidden for roles
-without the `logs` or `settings` permission (see [roles](Authentication#roles)).
+without the `logs` or `settings` permission (see [RBAC](RBAC)).
 
 ![Administration](images/administration.png)
 
