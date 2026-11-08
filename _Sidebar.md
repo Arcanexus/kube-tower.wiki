@@ -16,6 +16,7 @@
 - [RBAC](RBAC)
 - [Vulnerabilities](Vulnerabilities)
 - [Security](Security)
+- [Resources](Resources)
 - [Scaling](Scaling)
 - [Metrics and Grafana](Metrics-and-Grafana)
 
@@ -27,6 +28,7 @@
 - [Helm charts page](Helm-charts-page)
 - [Security page](Security-page)
 - [Clusters page](Clusters-page)
+- [Resources page](Resources-page)
 - [Administration page](Administration-page)
 - [Statuses and versions](Statuses-and-versions)
 

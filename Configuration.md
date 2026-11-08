@@ -54,6 +54,14 @@ kubernetesVersions:            # end of life and CVEs of the Kubernetes and cont
   osvUrl: https://api.osv.dev/v1/query                       # or a mirror of the OSV API
   warnDays: 90                 # a release that ends within this many days is a warning
   timeout: 20
+resources:                     # CPU and memory recommendations of krr, see resources.md
+  enabled: false               # the chart sets it with krr.enabled
+  serverUrl: ""                # the krr pod of the chart (set by the chart)
+  strategy: simple
+  namespaces: []               # empty: every namespace
+  interval: 24h
+  timeout: 15m
+  prometheus: []               # per cluster: url, clusterLabel, authHeaderEnv...
 vulnerabilities:               # see "Vulnerabilities (Trivy)" below
   enabled: true
   trivyOperator: true          # read Trivy Operator VulnerabilityReports
@@ -138,6 +146,7 @@ Environment overrides: `KUBE_TOWER_LOG_LEVEL`, `KUBE_TOWER_REFRESH_INTERVAL`, `K
 | `git` | [Helm charts read from git](Helm-charts-page), [troubleshooting](Troubleshooting#helm-charts) |
 | `vulnerabilities` | [vulnerabilities](Vulnerabilities), and the table below |
 | `security` | [security](Security) |
+| `resources` | [resources (krr)](Resources#settings) |
 | `auth` | [authentication](Authentication) |
 | `roles`, `internal`, `redis` | [scaling](Scaling) |
 | `logs` | [Logs tab](Administration-page#logs) |
