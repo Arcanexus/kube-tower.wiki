@@ -16,6 +16,7 @@
 - [RBAC](RBAC)
 - [Vulnerabilities](Vulnerabilities)
 - [Security](Security)
+- [Chart sources](Chart-sources)
 - [Resources](Resources)
 - [Scaling](Scaling)
 - [Metrics and Grafana](Metrics-and-Grafana)

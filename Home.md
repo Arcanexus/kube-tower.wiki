@@ -34,6 +34,7 @@ the CPU and memory each container reserves next to what it really uses.
 | --- | --- |
 | [Clusters](Clusters) | registering remote clusters, reusing ArgoCD clusters, EKS, GKE and AKS |
 | [Registries](Registries) | Docker Hub, ECR, Artifact Registry, ACR, Harbor, Artifactory...: credentials, cloud identities, private CAs |
+| [Chart sources](Chart-sources) | Helm charts of ArgoCD Applications, Flux HelmReleases and the helm command: what is read, permissions, repositories |
 | [Authentication](Authentication) | admin account, local accounts, single sign-on with OIDC (Authentik, Dex, Keycloak) |
 | [RBAC](RBAC) | roles, permissions per action, clusters each role sees, roles from OIDC groups |
 | [Vulnerabilities](Vulnerabilities) | CVEs from Trivy Operator reports or Trivy, the Trivy setups |

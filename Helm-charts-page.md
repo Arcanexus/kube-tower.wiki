@@ -1,5 +1,6 @@
-One line per Helm source of every ArgoCD Application (a multi-source Application gives several lines),
-with the chart and all its subcharts. How lists and detail panels work in general is in
+One line per chart deployed by an ArgoCD Application (one per Helm source of a multi-source Application),
+a Flux HelmRelease or the helm command (see [where charts are found](Chart-sources)), with the chart
+and all its subcharts. How lists and detail panels work in general is in
 [usage](Usage).
 
 ![Helm charts](images/charts.png)
@@ -12,16 +13,16 @@ with the chart and all its subcharts. How lists and detail panels work in genera
 | Current, Latest | Version deployed and latest version published, with its release date: `created` in the `index.yaml` of the repository, or the `org.opencontainers.image.created` annotation of an OCI chart (pushed with Helm 3.15 or later). Off with `helm.fetchReleaseDates: false` |
 | Status | The chart and its subcharts as **one tree** (3 levels), each with its version (→ latest when behind) and its status |
 | Repository | Where the chart comes from, and its type (`helm`, `oci`, `git`) |
-| ArgoCD Application | The Application, its cluster and destination namespace |
+| Deployed by | *ArgoCD Application*, *Flux HelmRelease* or *Helm release*, its name, cluster and destination namespace |
 
 - A chart up to date with an outdated subchart says how many subcharts are behind, and counts as
   `outdated` in the chips and the sort.
-- **Search** by chart, Application or repository.
+- **Search** by chart, Application, HelmRelease, release or repository (`flux`, `helm release` find them all).
 - How each kind of source is compared: [statuses and versions](Statuses-and-versions#helm-charts).
 
 ## Subcharts not deployed
 
-A subchart that the Helm values of the Application leave out of the release is shown **not deployed**,
+A subchart that the Helm values of the release leave out is shown **not deployed**,
 with the reason (e.g. `bitwarden-sdk-server.enabled is false`):
 
 - its version is still compared, but it does not count in the status of the chart, the chips, the sort,
@@ -32,11 +33,14 @@ with the reason (e.g. `bitwarden-sdk-server.enabled is false`):
   `valuesObject` and `parameters`;
 - a value file that cannot be read (private git without `git.token`...) gives a warning, and every
   subchart then counts as deployed;
+- a Flux HelmRelease uses its `spec.values` (not `valuesFrom`), a Helm release the values it was
+  installed with;
 - only the booleans of the inline values are kept, the other values can hold secrets.
 
 ## Detail panel
 
-The source, the ArgoCD Application, links to the repository and Artifact Hub, and the subchart tree
+The source, the ArgoCD Application, Flux HelmRelease or Helm release, links to the repository and Artifact Hub
+(for a Helm release, the repository found in `helm.repositories` or on Artifact Hub), and the subchart tree
 with the repository of each subchart.
 
 ![Chart details](images/chart-detail.png)

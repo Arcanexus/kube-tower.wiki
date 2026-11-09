@@ -4,7 +4,7 @@ How to find your way in kube-tower: what every page has in common. Each page has
 | --- | --- | --- |
 | **Overview** | What to act on first, figures of the whole inventory | [Overview page](Overview-page) |
 | **Images** | Every image, its versions and its vulnerabilities | [Images page](Images-page) |
-| **Helm charts** | Every chart of the ArgoCD Applications and its subcharts | [Helm charts page](Helm-charts-page) |
+| **Helm charts** | Every chart of the ArgoCD Applications, Flux HelmReleases and Helm releases, and its subcharts | [Helm charts page](Helm-charts-page) |
 | **Security** | The reports of Trivy Operator | [Security page](Security-page) |
 | **Clusters** | The nodes of every cluster and their versions | [Clusters page](Clusters-page) |
 | **Resources** | CPU and memory recommendations of krr (when `krr.enabled`) | [Resources page](Resources-page) |

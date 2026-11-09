@@ -45,6 +45,10 @@ helm:
   includePrerelease: false
   checkDependencies: true     # subcharts, and their own subcharts (3 levels)
   fetchReleaseDates: true     # when the latest versions were published (index.yaml, OCI annotation)
+  flux: true                  # Flux HelmReleases, see chart-sources.md
+  releases: false             # releases installed with the helm command (needs list secrets)
+  repositories: {}            # chart name or pattern -> repository, for those releases
+  artifactHubUrl: https://artifacthub.io   # else looked up there; "" = no lookup
 security:                      # Trivy Operator security reports, see security.md
   enabled: true
   exposedSecrets: true         # false: leave the exposed secrets out
@@ -141,7 +145,7 @@ Environment overrides: `KUBE_TOWER_LOG_LEVEL`, `KUBE_TOWER_REFRESH_INTERVAL`, `K
 | Section | Guide |
 | --- | --- |
 | `clusters` | [clusters](Clusters) |
-| `images`, `helm` | [statuses and versions](Statuses-and-versions), [Images page](Images-page), [Helm charts page](Helm-charts-page) |
+| `images`, `helm` | [statuses and versions](Statuses-and-versions), [Images page](Images-page), [Helm charts page](Helm-charts-page), [where charts are found](Chart-sources) |
 | `registries` | [registries](Registries) |
 | `git` | [Helm charts read from git](Helm-charts-page), [troubleshooting](Troubleshooting#helm-charts) |
 | `vulnerabilities` | [vulnerabilities](Vulnerabilities), and the table below |
