@@ -64,6 +64,8 @@ extraEnv:
 
 ## Settings
 
+The modes and every key are summed up in [configuration](Configuration#resources-krr).
+
 ```yaml
 resources:
   enabled: false        # the chart sets it when krr.enabled
