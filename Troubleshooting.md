@@ -104,6 +104,12 @@ not found, not enough history, kube-state-metrics missing, token refused) and th
 | Distributed mode: log `Valkey cannot be reached` or `cannot read the tasks from Valkey`, pages frozen on an old state | The pods talk through Valkey only: it is down, its password is wrong, or a NetworkPolicy blocks it | `kubectl -n kube-tower get pods -l app.kubernetes.io/component=valkey`, check `redis.url` / `redis.existingSecret`; the pods try again with growing delays and catch up once it answers |
 | Distributed mode: an action (Scan now, rescan) answers `the controller cannot be reached: no answer within 45s` | No active controller reads the actions in Valkey (it is starting, or a standby is taking over) | Wait about 15 s for the standby to take over; check the controller pods and their Lease (`kubectl -n kube-tower get lease`) |
 
+## Metrics and Grafana
+
+| Symptom | Cause | Fix |
+| --- | --- | --- |
+| A Grafana table (*Workloads running an outdated image*…) shows `found duplicate series for the match group … many-to-many matching not allowed`, the counts are doubled | Prometheus scrapes kube-tower twice (the chart's ServiceMonitor and a static scrape configuration): every series comes twice, with a different `job` | Pick one job in the **Job** selector of the dashboard, or remove one of the two scrapes ([metrics](Metrics-and-Grafana#scraping)) |
+
 ---
 
 _This page is generated from [docs/troubleshooting.md](https://github.com/Arcanexus/kube-tower/blob/main/docs/troubleshooting.md): edit it there._
