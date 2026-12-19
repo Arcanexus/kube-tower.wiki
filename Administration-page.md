@@ -58,7 +58,10 @@ the list of that cluster. See [clusters](Clusters). Their nodes are on the [Clus
 ## API
 
 Links to the API documentation (`api/docs`), the last scan as JSON (`api/snapshot`) and the metrics
-(`metrics`). See [API](API).
+(`metrics`), and the list of the endpoints, among them `api/summary` for [home dashboards](Homepage-and-dashboards).
+With the login on, the **API keys** of `auth.apiKeys`: name, role, expiration and whether each one is
+**valid**, **expired**, in the **wrong format** or its **key missing**, never the keys themselves (see
+[API keys](Authentication#api-keys)). See [API](API).
 
 ## Logs
 

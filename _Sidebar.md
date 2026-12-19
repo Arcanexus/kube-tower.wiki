@@ -20,6 +20,7 @@
 - [Resources](Resources)
 - [Scaling](Scaling)
 - [Metrics and Grafana](Metrics-and-Grafana)
+- [Homepage and dashboards](Homepage-and-dashboards)
 
 **Use the UI**
 
