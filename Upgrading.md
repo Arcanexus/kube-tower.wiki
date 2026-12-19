@@ -18,6 +18,13 @@ Bump `targetRevision` to the new chart version in the Application and sync.
 
 Read the [changelog](https://github.com/Arcanexus/kube-tower/blob/main/CHANGELOG.md) for every change. What needs a step of yours:
 
+### 1.4.0: API keys and the summary endpoint
+
+- Nothing to change: no new permission, every new setting is off by default.
+- To show kube-tower on Homepage (or Dashy, Glance, Homarr), create an [API key](Authentication#api-keys)
+  (`auth.apiKeys`, a value `kt_` followed by at least 32 random characters in a Secret) and follow
+  [Homepage and dashboards](Homepage-and-dashboards).
+
 ### 1.3.0: krr, Flux, Helm releases and deprecated APIs
 
 - On remote clusters, apply [`deploy/remote-cluster-rbac.yaml`](https://github.com/Arcanexus/kube-tower/blob/main/deploy/remote-cluster-rbac.yaml)
