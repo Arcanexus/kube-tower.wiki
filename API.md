@@ -1,6 +1,6 @@
 Everything the pages show is also available as JSON, for scripts and other tools. The interactive
 OpenAPI documentation is served by kube-tower itself on `/api/docs`; the API tab of the
-[Administration](Administration-page#api) page links to it. Prometheus metrics are on `/metrics`, see
+[Administration](Administration-page#api) page links to it. Prometheus metrics are on `/metrics` (port `metrics` of the controller, `9090`), see
 [Metrics and Grafana](Metrics-and-Grafana).
 
 ## Endpoints
