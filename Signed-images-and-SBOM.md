@@ -54,6 +54,14 @@ Scanners read the SBOM directly: `trivy sbom kube-tower-v1.5.0.spdx.json`, `gryp
 
 Images and charts published before 1.5.0 are not signed and have no SBOM.
 
+## Build
+
+The workflows that build and publish the image and the chart use third-party GitHub Actions pinned
+by commit SHA (`uses: docker/build-push-action@<sha> # v7.4.0`), not by tag: a tag can be moved to other
+code, a commit cannot. Dependabot (`github-actions` ecosystem) proposes the new versions every week and
+updates the SHA and the comment together. Only the jobs that publish get `packages: write` or
+`id-token: write`.
+
 ---
 
 _This page is generated from [docs/supply-chain.md](https://github.com/Arcanexus/kube-tower/blob/main/docs/supply-chain.md): edit it there._
