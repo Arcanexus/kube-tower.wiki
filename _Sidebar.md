@@ -21,6 +21,8 @@
 - [Scaling](Scaling)
 - [Metrics and Grafana](Metrics-and-Grafana)
 - [Homepage and dashboards](Homepage-and-dashboards)
+- [Notifications](Notifications)
+- [Muting](Muting)
 
 **Use the UI**
 
@@ -41,6 +43,7 @@
 - [API](API)
 - [Permissions](Permissions)
 - [Network and ports](Network-and-ports)
+- [Signed images and SBOM](Signed-images-and-SBOM)
 
 **Help**
 
