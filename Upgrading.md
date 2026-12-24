@@ -27,6 +27,9 @@ Read the [changelog](https://github.com/Arcanexus/kube-tower/blob/main/CHANGELOG
   ntfy, its port (usually `443`) must be in `networkPolicy.egress.ports`.
 - From 1.5.0, the image and the chart are signed with cosign and the image carries its SBOM:
   [verify them](Signed-images-and-SBOM) before deploying, or in an admission policy.
+- The Valkey of the chart now writes an append-only file (`redis.valkey.appendonly`). Set
+  `redis.valkey.persistence.enabled: true` (and `size`, `storageClass`) to keep the inventory on a
+  PersistentVolumeClaim when the Valkey pod is replaced; its Deployment then uses the `Recreate` strategy.
 
 ### 1.4.0: API keys and the summary endpoint
 
